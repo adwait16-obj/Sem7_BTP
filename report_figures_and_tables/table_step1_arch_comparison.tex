@@ -1,0 +1,17 @@
+\begin{table}[h!]
+\centering
+\caption{Phase 1 Screening Across 8 $(d, w)$ Configurations ($d \in \{4,8\},\, w \in \{64,128,256,512\}$, 10k Steps). \texttt{Discrete\_FEM\_NN} (A3) dominates in speed, memory, and physical residual.}
+\label{tab:step1_arch_screening}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{Architecture} & \textbf{Mean Time (s)} & \textbf{Mean VRAM (MB)} & \textbf{Best Rel $L_2$} & \textbf{Best FEM Res $\|\mathbf{r}\|_2$} & \textbf{Best $C_D$ (Ref: 0.419)} & \textbf{Stability} \\
+\midrule
+A1: Strong\_PINN & 867.6 & 941.3 & 0.9431 & 3.46e-01 & 0.0001 & 8/8 stable \\
+A2: Weak\_Quadrature\_PINN & 1806.9 & 1904.8 & 0.9366 & 4.90e-01 & 0.0020 & 1/8 zero-collapse (d8\_w512) \\
+\textbf{A3: Discrete\_FEM\_NN} & 525.3 & 480.9 & 0.7713 & 3.75e-02 & 0.0503 & 8/8 stable \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

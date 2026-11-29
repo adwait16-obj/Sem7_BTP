@@ -1,0 +1,18 @@
+{
+  "Precision": "FP32->FP64 (Phase 2C)",
+  "Status": "MAX_ITERS",
+  "Iters_Run": 25000,
+  "Train_Time_s": 5313.609,
+  "Peak_VRAM_MB": 956.11,
+  "Final_Loss": 1.528176538697566e-10,
+  "Mean_Rel_L1": 0.20123,
+  "Mean_Rel_L2": 0.17782,
+  "Unified_FEM_Res": 0.0035013176894460518,
+  "C_D": 0.42544,
+  "CD_Err_Pct": 1.55,
+  "C_L": 0.08452,
+  "CL_Err_Pct": 23.5,
+  "Params": 62787,
+  "Func_Evals": 46370,
+  "Time_vs_FEM": 96.236
+}

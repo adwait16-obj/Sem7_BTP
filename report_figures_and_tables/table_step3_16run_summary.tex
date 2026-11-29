@@ -1,0 +1,28 @@
+\begin{table}[h!]
+\centering
+\caption{Complete 16-Configuration Capacity Sweep for \texttt{Discrete\_FEM\_NN} (\texttt{tanh}, 5k Adam + Scaled L-BFGS). Narrow \texttt{w64} networks dominate every depth, with \texttt{d16\_w64} achieving the global minimum error.}
+\label{tab:step3_16run_sweep}
+\small
+\begin{tabular}{@{}cccccc@{}}
+\toprule
+\textbf{Config} & \textbf{Status} & \textbf{Iters (Est.)} & \textbf{Time (s)} & \textbf{Final Loss} & \textbf{Final Rel $L_2$} \\
+\midrule
+\texttt{d4\_w64} & CAP & 25,000 & 872.7 & 6.354e-10 & 0.3281 \\
+\texttt{d4\_w128} & STALLED & 22,700 & 965.3 & 7.189e-10 & 0.3735 \\
+\texttt{d4\_w256} & CAP & 25,000 & 1624.8 & 1.775e-09 & 0.4673 \\
+\texttt{d4\_w512} & CAP & 25,000 & 4127.5 & 4.287e-09 & 0.5854 \\
+\texttt{d8\_w64} & STALLED & 20,200 & 874.6 & 3.557e-10 & 0.2802 \\
+\texttt{d8\_w128} & STALLED & 20,200 & 1255.9 & 4.865e-10 & 0.2850 \\
+\texttt{d8\_w256} & STALLED & 20,200 & 3176.2 & 1.002e-09 & 0.3839 \\
+\texttt{d8\_w512} & CAP & 25,000 & 10096.6 & 9.469e-10 & 0.3700 \\
+\textbf{\texttt{d16\_w64}} & STALLED & 20,200 & 1264.4 & 1.768e-10 & \textbf{0.1885} \\
+\texttt{d16\_w128} & STALLED & 15,200 & 1437.1 & 4.369e-10 & 0.2637 \\
+\texttt{d16\_w256} & CAP & 22,500 & 6610.4 & 3.867e-10 & 0.2648 \\
+\texttt{d16\_w512} & STALLED & 5,200 & 2016.4 & 1.249e-06 & 0.7971 \\
+\texttt{d32\_w64} & STALLED & 5,200 & 263.7 & 1.245e-06 & 0.7960 \\
+\texttt{d32\_w128} & STALLED & 5,200 & 446.8 & 1.245e-06 & 0.7967 \\
+\texttt{d32\_w256} & STALLED & 5,200 & 1268.7 & 1.250e-06 & 0.7974 \\
+\texttt{d32\_w512} & STALLED & 5,200 & 4078.0 & 1.250e-06 & 0.7975 \\
+\bottomrule
+\end{tabular}
+\end{table}

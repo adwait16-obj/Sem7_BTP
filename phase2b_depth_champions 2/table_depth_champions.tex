@@ -1,0 +1,18 @@
+\begin{table}[h!]
+\centering
+\caption{Comparison of the Best-Performing \texttt{Discrete\_FEM\_NN} Models Across Network Depths ($L \in \{4, 8, 16, 32\}$, $W=64$, \texttt{tanh} + Scaled Adam--L-BFGS). Reference FEM: $T_{\text{FEM}}=55.21\text{ s}$, $C_D=0.41896$, $C_L=0.11047$.}
+\label{tab:phase2b_depth_champions}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}ccccccccccc@{}}
+\toprule
+\textbf{Config} & \textbf{Params} & \textbf{Status} & \textbf{Iters} & \textbf{Time (s)} & \textbf{VRAM (MB)} & \textbf{Final Loss} & \textbf{Rel $L_1$} & \textbf{Rel $L_2$} & \textbf{$C_D$ (Err\%)} & \textbf{$C_L$ (Err\%)} \\
+\midrule
+\texttt{d4\_w64} & 12,867 & LBFGS\_STALLED & 25,953 & 998.3 & 166.5 & 6.52e-10 & 0.2994 & 0.3424 & 0.2093 (50.0\%) & -0.0013 (101.2\%) \\
+\texttt{d8\_w64} & 29,507 & LBFGS\_STALLED & 22,275 & 967.0 & 217.3 & 3.33e-10 & 0.2457 & 0.2519 & 0.2903 (30.7\%) & 0.0421 (61.9\%) \\
+\textbf{\texttt{d16\_w64}} & 62,787 & LBFGS\_STALLED & 16,746 & 957.8 & 321.2 & 2.35e-10 & 0.2247 & \textbf{0.2132} & 0.3720 (11.2\%) & 0.0109 (90.1\%) \\
+\texttt{d32\_w64} & 129,347 & LBFGS\_STALLED & 5,213 & 267.5 & 491.0 & 1.25e-06 & 0.7002 & 0.7972 & 10.1312 (2318.2\%) & 0.0049 (95.5\%) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

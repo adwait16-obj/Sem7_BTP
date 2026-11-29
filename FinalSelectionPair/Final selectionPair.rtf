@@ -1,0 +1,231 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2908
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fmodern\fcharset0 Courier;\f1\fmodern\fcharset0 Courier-Bold;\f2\fswiss\fcharset0 Helvetica-Bold;
+\f3\fswiss\fcharset0 Helvetica;\f4\fnil\fcharset0 HelveticaNeue;}
+{\colortbl;\red255\green255\blue255;\red24\green24\blue24;\red255\green255\blue255;\red0\green0\blue0;
+\red239\green239\blue239;\red24\green24\blue24;\red0\green0\blue0;\red227\green236\blue254;}
+{\*\expandedcolortbl;;\cssrgb\c12157\c12157\c12157;\cssrgb\c100000\c100000\c100000;\cssrgb\c0\c0\c0;
+\cssrgb\c94902\c94902\c94902;\cssrgb\c12157\c12157\c12157\c7843;\cssrgb\c0\c0\c0\c84706;\cssrgb\c90980\c94118\c99608;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 === Running 3-Way L-BFGS Fix & LR Decay Verification (Tol=1e-09, Max=25000) ===\
+\
+--- tanh_adam_cosine ---\
+  [tanh_adam_cosine] CP  1000 | Raw Loss: 1.246e-06 | L2: 0.7736 | Time:   22.5s\
+  [tanh_adam_cosine] CP  2500 | Raw Loss: 1.371e-06 | L2: 0.7750 | Time:   45.0s\
+  [tanh_adam_cosine] CP  5000 | Raw Loss: 1.645e-06 | L2: 0.7672 | Time:   83.7s\
+  [tanh_adam_cosine] CP  7500 | Raw Loss: 1.460e-07 | L2: 1.1375 | Time:  121.8s\
+  [tanh_adam_cosine] CP 10000 | Raw Loss: 1.690e-07 | L2: 1.1443 | Time:  159.6s\
+  [tanh_adam_cosine] CP 12500 | Raw Loss: 8.535e-08 | L2: 1.1787 | Time:  197.5s\
+  [tanh_adam_cosine] CP 15000 | Raw Loss: 6.567e-08 | L2: 1.1605 | Time:  235.4s\
+  [tanh_adam_cosine] CP 17500 | Raw Loss: 4.908e-08 | L2: 1.1626 | Time:  273.3s\
+  [tanh_adam_cosine] CP 20000 | Raw Loss: 4.202e-08 | L2: 1.1635 | Time:  311.3s\
+  [tanh_adam_cosine] CP 22500 | Raw Loss: 3.807e-08 | L2: 1.1551 | Time:  349.9s\
+  [tanh_adam_cosine] CP 25000 | Raw Loss: 3.685e-08 | L2: 1.1500 | Time:  387.8s\
+\
+--- tanh_adam_lbfgs ---\
+  [tanh_adam_lbfgs ] CP  1000 | Raw Loss: 1.246e-06 | L2: 0.7736 | Time:   15.1s\
+  [tanh_adam_lbfgs ] CP  2500 | Raw Loss: 1.221e-06 | L2: 0.7745 | Time:   37.8s\
+  [tanh_adam_lbfgs ] CP  5000 | Raw Loss: 9.645e-07 | L2: 0.7648 | Time:   75.8s\
+  [tanh_adam_lbfgs ] -> Switching to scaled L-BFGS (x1e+06) at iter 5000\
+  [tanh_adam_lbfgs ] CP  7500 | Raw Loss: 8.955e-09 | L2: 0.6136 | Time:  171.8s\
+  [tanh_adam_lbfgs ] CP 10000 | Raw Loss: 2.440e-09 | L2: 0.4364 | Time:  268.1s\
+  [tanh_adam_lbfgs ] CP 12500 | Raw Loss: 1.804e-09 | L2: 0.4027 | Time:  365.2s\
+  [tanh_adam_lbfgs ] CP 15000 | Raw Loss: 1.321e-09 | L2: 0.3826 | Time:  461.2s\
+  [tanh_adam_lbfgs ] CONVERGED | Raw Loss: 9.999e-10 | L2: 0.3650 | Time:  549.9s\
+\
+--- gelu_adam_lbfgs ---\
+  [gelu_adam_lbfgs ] CP  1000 | Raw Loss: 1.185e-06 | L2: 0.7764 | Time:   15.3s\
+  [gelu_adam_lbfgs ] CP  2500 | Raw Loss: 1.150e-06 | L2: 0.7738 | Time:   37.8s\
+  [gelu_adam_lbfgs ] CP  5000 | Raw Loss: 7.935e-07 | L2: 0.8218 | Time:   75.6s\
+  [gelu_adam_lbfgs ] -> Switching to scaled L-BFGS (x1e+06) at iter 5000\
+  [gelu_adam_lbfgs ] CP  7500 | Raw Loss: 9.889e-08 | L2: 1.2990 | Time:  170.9s\
+  [gelu_adam_lbfgs ] CP 10000 | Raw Loss: 4.641e-08 | L2: 1.1363 | Time:  266.0s\
+  [gelu_adam_lbfgs ] CP 12500 | Raw Loss: 2.410e-08 | L2: 0.9804 | Time:  362.1s\
+  [gelu_adam_lbfgs ] CP 15000 | Raw Loss: 1.201e-08 | L2: 0.7406 | Time:  457.9s\
+  [gelu_adam_lbfgs ] CP 17500 | Raw Loss: 7.647e-09 | L2: 0.6419 | Time:  554.0s\
+  [gelu_adam_lbfgs ] CP 20000 | Raw Loss: 4.432e-09 | L2: 0.5731 | Time:  650.2s\
+  [gelu_adam_lbfgs ] CP 22500 | Raw Loss: 3.039e-09 | L2: 0.5189 | Time:  746.6s\
+  [gelu_adam_lbfgs ] CP 25000 | Raw Loss: 2.483e-09 | L2: 0.4868 | Time:  842.9s\
+\
+================ VERIFICATION SUMMARY TABLE ================\
+
+\itap1\trowd \taflags5 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth113\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx664
+\clvertalc \clshdrawnil \clwWidth2008\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx1329
+\clvertalc \clshdrawnil \clwWidth1526\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx1993
+\clvertalc \clshdrawnil \clwWidth1404\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx2658
+\clvertalc \clshdrawnil \clwWidth1560\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx3323
+\clvertalc \clshdrawnil \clwWidth1872\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx3987
+\clvertalc \clshdrawnil \clwWidth1716\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx4652
+\clvertalc \clshdrawnil \clwWidth2496\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx5316
+\clvertalc \clshdrawnil \clwWidth1560\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx5981
+\clvertalc \clshdrawnil \clwWidth1716\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx6646
+\clvertalc \clshdrawnil \clwWidth1716\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx7310
+\clvertalc \clshdrawnil \clwWidth847\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx7975
+\clvertalc \clshdrawnil \clwWidth927\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt130 \clpadl130 \clpadb130 \clpadr130 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+
+\f1\b\fs26 \cf0 \cb1 \strokec4 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 Config\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 Status\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 Iters_Run\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 Func_Evals\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 Train_Time_s\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 Time_vs_FEM\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 Mean_ms_per_Iter\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 Final_Loss\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 Mean_Rel_L1\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 Mean_Rel_L2\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 C_D\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 C_L\cf0 \cb1 \cell \row
+
+\itap1\trowd \taflags5 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat5 \clwWidth133\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx664
+\clvertalc \clcbpat5 \clwWidth2028\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx1329
+\clvertalc \clcbpat5 \clwWidth1546\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx1993
+\clvertalc \clcbpat5 \clwWidth1424\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx2658
+\clvertalc \clcbpat5 \clwWidth1580\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx3323
+\clvertalc \clcbpat5 \clwWidth1892\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx3987
+\clvertalc \clcbpat5 \clwWidth1736\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx4652
+\clvertalc \clcbpat5 \clwWidth2516\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx5316
+\clvertalc \clcbpat5 \clwWidth1580\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx5981
+\clvertalc \clcbpat5 \clwWidth1736\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx6646
+\clvertalc \clcbpat5 \clwWidth1736\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx7310
+\clvertalc \clcbpat5 \clwWidth867\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx7975
+\clvertalc \clcbpat5 \clwWidth947\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f2\fs24 \cf2 \cb3 0\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+
+\f3\b0 \cf2 \cb3 tanh_adam_cosine\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 MAX_ITERS\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 25000\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 25000\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 387.830\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 6.457\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 15.485\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 3.684607e-08\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 1.38879\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 1.14998\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 0.17840\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 0.03861\cf0 \cb1 \cell \row
+
+\itap1\trowd \taflags5 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth133\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx664
+\clvertalc \clshdrawnil \clwWidth2028\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx1329
+\clvertalc \clshdrawnil \clwWidth1546\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx1993
+\clvertalc \clshdrawnil \clwWidth1424\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx2658
+\clvertalc \clshdrawnil \clwWidth1580\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx3323
+\clvertalc \clshdrawnil \clwWidth1892\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx3987
+\clvertalc \clshdrawnil \clwWidth1736\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx4652
+\clvertalc \clshdrawnil \clwWidth2516\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx5316
+\clvertalc \clshdrawnil \clwWidth1580\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx5981
+\clvertalc \clshdrawnil \clwWidth1736\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx6646
+\clvertalc \clshdrawnil \clwWidth1736\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx7310
+\clvertalc \clshdrawnil \clwWidth867\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx7975
+\clvertalc \clshdrawnil \clwWidth947\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f2\b \cf2 \cb3 1\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+
+\f3\b0 \cf2 \cb3 tanh_adam_lbfgs\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 CONVERGED\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 17292\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 30617\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 549.855\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 9.155\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 31.768\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 9.998778e-10\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 0.27655\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 0.36501\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 0.22522\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 0.02736\cf0 \cb1 \cell \row
+
+\itap1\trowd \taflags5 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat6 \clwWidth133\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx664
+\clvertalc \clcbpat6 \clwWidth2028\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx1329
+\clvertalc \clcbpat6 \clwWidth1546\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx1993
+\clvertalc \clcbpat6 \clwWidth1424\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx2658
+\clvertalc \clcbpat6 \clwWidth1580\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx3323
+\clvertalc \clcbpat6 \clwWidth1892\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx3987
+\clvertalc \clcbpat6 \clwWidth1736\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx4652
+\clvertalc \clcbpat6 \clwWidth2516\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx5316
+\clvertalc \clcbpat6 \clwWidth1580\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx5981
+\clvertalc \clcbpat6 \clwWidth1736\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx6646
+\clvertalc \clcbpat6 \clwWidth1736\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx7310
+\clvertalc \clcbpat6 \clwWidth867\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx7975
+\clvertalc \clcbpat6 \clwWidth947\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt120 \clpadl120 \clpadb120 \clpadr120 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f2\b \cf2 \cb3 2\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+
+\f3\b0 \cf2 \cb3 gelu_adam_lbfgs\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 MAX_ITERS\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 25000\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 46680\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 842.944\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 14.035\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 33.690\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 2.482748e-09\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 0.39509\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 0.48681\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 0.20988\cf0 \cb1 \cell 
+\pard\intbl\itap1\pardeftab720\qr\partightenfactor0
+\cf2 \cb3 -0.00803\cf0 \cb1 \cell \lastrow\row
+\pard\pardeftab720\qc\partightenfactor0
+
+\f4\fs22 \cf7 \cb8 \strokec7 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs28 \cf2 \cb3 \strokec2 \
+}

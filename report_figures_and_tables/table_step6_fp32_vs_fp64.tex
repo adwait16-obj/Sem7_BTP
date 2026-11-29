@@ -1,0 +1,19 @@
+\begin{table}[h!]
+\centering
+\caption{Mixed-Precision Stage Promotion on Champion \texttt{d16\_w64} (\texttt{tanh} + Scaled Adam--L-BFGS): Overcoming the \texttt{float32} Line-Search Stall Floor.}
+\label{tab:step6_fp32_vs_fp64}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+\textbf{Stage / Run} & \textbf{Iters} & \textbf{Time (s)} & \textbf{VRAM (MB)} & \textbf{Final Loss} & \textbf{Rel $L_1$} & \textbf{Rel $L_2$} & \textbf{FEM Res $\|\mathbf{r}\|_2$} & \textbf{$C_D$ (Err\%)} & \textbf{$C_L$ (Err\%)} \\
+\midrule
+FP32 (Phase 2B) & 16,746 & 957.8 & 321.2 & 2.35e-10 & 0.2247 & 0.2132 & 4.3420e-03 & 0.3720 (11.22\%) & 0.0109 (90.12\%) \\
+FP64 @ 25k & 25,000 & 5313.6 & 515.4 & 1.53e-10 & 0.2012 & 0.1778 & 3.5013e-03 & 0.4254 (1.55\%) & 0.0845 (23.50\%) \\
+FP64 @ 40k & 40,000 & 9209.2 & 957.1 & 1.12e-10 & 0.2021 & 0.1800 & 3.0023e-03 & 0.4471 (6.71\%) & 0.0955 (13.55\%) \\
+\midrule
+\textbf{Classical FEM ($P_2$--$P_1$)} & 5 (Newton) & 55.2 & 500.0 & -- & 0.0000 & 0.0000 & $2.73\times 10^{-14}$ & \textbf{0.4190} & \textbf{0.1105} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

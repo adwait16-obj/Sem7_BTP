@@ -1,0 +1,18 @@
+{
+  "Run": "FP64 @ 40k",
+  "Status": "MAX_ITERS",
+  "Iters_Run": 40000,
+  "Train_Time_s": 9209.182,
+  "Peak_VRAM_MB": 957.07,
+  "Final_Loss": 1.1236377005653148e-10,
+  "Mean_Rel_L1": 0.20211,
+  "Mean_Rel_L2": 0.18002,
+  "Unified_FEM_Res": 0.0030023195559175106,
+  "C_D": 0.44705,
+  "CD_Err_Pct": 6.71,
+  "C_L": 0.0955,
+  "CL_Err_Pct": 13.55,
+  "Params": 62787,
+  "Func_Evals": 77454,
+  "Time_vs_FEM": 166.789
+}
